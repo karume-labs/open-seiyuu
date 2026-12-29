@@ -112,9 +112,6 @@ While on-device inference works, I plan to migrate the heavy processing to a ded
 
 ## License
 
-This project is open-sourced under the **GNU Affero General Public License v3.0 (AGPLv3)**.
+Copyright (c) 2026 karume-labs.
 
-* **Free Use:** You are free to use this for research, education, or open-source projects, provided your project is also open-sourced under the AGPLv3.
-* **Commercial Use:** If you wish to use this code in a proprietary/closed-source commercial product (where you do not share your source code), you **must** purchase a Commercial License.
-
-**Contact me for commercial licensing:** karume.dev+seiyuu@gmail.com
+This project is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0). See the [LICENSE.md](LICENSE.md) file for the full terms, including the restriction on AI training.
